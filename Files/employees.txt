@@ -1,0 +1,5 @@
+Takbir;1;23;Male;A+;Kuril,Khilkhet;01631107101;Rider;Null
+Aria;2;20;Female;O+;Mirpur;016348978101;Teacher;Null
+Sakib;3;28;Male;B-;Uttora;016348978101;Chef;Null
+Rakib;5;45;Male;A-;Mohammodpur;013348978101;Guard;Null
+Renesa;9;21;Female;O+;sdfg;01218993;Helping Hand;Null
